@@ -1,4 +1,4 @@
-.DS_Store
+# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -7,14 +7,42 @@ __pycache__/
 .venv/
 venv/
 
-data/
+# Credentials and local configuration
+.env
+.env.*
+*.key
+credentials*.json
+
+# Raw/processed data and trained artifacts
+/JEPA-for-t-cells/data/
+/JEPA-for-t-cells/BTLA-embedding/data/
+/BulkFormer/data/
+/BulkFormer/BTLA_CSLS_multiomics/data/
 runs/
-outputs/
+**/runs/
+results/
+**/results/
 checkpoints/
+**/checkpoints/
 *.ckpt
 *.pt
-*.npz
+*.pth
+*.h5
 *.h5ad
-*.zarr/
+*.loom
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.pickle
+
+# Generated reports and figures
 *.png
 *.pdf
+*.svg
+*.log
+lightning_logs/
+wandb/
+
+# Notebook state
+.ipynb_checkpoints/

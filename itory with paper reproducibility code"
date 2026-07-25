@@ -1,0 +1,134 @@
+ .gitignore                                                       |   38 [32m+[m[31m-[m
+ BulkFormer/BTLA_CSLS_multiomics/README_BULKFORMER.md             |  101 [32m+[m
+ BulkFormer/BTLA_CSLS_multiomics/README_NEW_EMBEDDING_MODEL.md    |  435 [32m++[m
+ .../resources/tf_lists/human_tfs_pySCENIC.txt                    | 1839 [32m+++++[m
+ .../scripts/build_btla_csls_multiomics_notebooks.py              | 1849 [32m+++++[m
+ BulkFormer/BTLA_CSLS_multiomics/scripts/build_nb05_notebook.py   |  788 [32m+++[m
+ BulkFormer/BTLA_CSLS_multiomics/scripts/build_nb06_notebook.py   |  269 [32m+[m
+ .../BTLA_CSLS_multiomics/scripts/csls_multiomics_concordance.py  |  170 [32m+[m
+ BulkFormer/BTLA_CSLS_multiomics/scripts/grade_nb04_cards.py      |  287 [32m+[m
+ .../BTLA_CSLS_multiomics/scripts/grade_nb08d_bulkformer_cards.py |  260 [32m+[m
+ BulkFormer/BTLA_CSLS_multiomics/scripts/grade_nb08d_cards.py     |  302 [32m+[m
+ .../scripts/plot_integrated_evidence_figures.py                  |  502 [32m++[m
+ BulkFormer/BTLA_CSLS_multiomics/scripts/run_nb04_paperclip.py    |  323 [32m+[m
+ .../scripts/run_nb08d_bulkformer_paperclip.py                    |  199 [32m+[m
+ BulkFormer/BTLA_CSLS_multiomics/scripts/run_nb08d_paperclip.py   |  200 [32m+[m
+ BulkFormer/bulkformer_pipeline.ipynb                             | 2765 [32m++++++++[m
+ BulkFormer/format_btla_for_bulkformer.py                         |  100 [32m+[m
+ BulkFormer/model/config.py                                       |   72 [32m+[m
+ BulkFormer/utils/BulkFormer.py                                   |  120 [32m+[m
+ BulkFormer/utils/BulkFormer_block.py                             |   40 [32m+[m
+ BulkFormer/utils/Rope.py                                         |   19 [32m+[m
+ EXPERIMENT_1_REPORT.md                                           |  276 [31m-[m
+ EXPERIMENT_2_REPORT.md                                           |   30 [31m-[m
+ EXPERIMENT_2_REPORT_135k.md                                      |   30 [31m-[m
+ JEPA-for-t-cells/BTLA-embedding/README.md                        |  105 [32m+[m
+ JEPA-for-t-cells/BTLA-embedding/run_pipeline.sh                  |   60 [32m+[m
+ JEPA-for-t-cells/BTLA-embedding/run_pipeline_armB.sh             |   99 [32m+[m
+ {configs => JEPA-for-t-cells/configs}/donor_split.json           |    0
+ {configs => JEPA-for-t-cells/configs}/exp3.yaml                  |    0
+ {configs => JEPA-for-t-cells/configs}/heldout_genes.json         |    0
+ {configs => JEPA-for-t-cells/configs}/poc.yaml                   |    0
+ benchmarking.md => JEPA-for-t-cells/documents/benchmarking.md    |    0
+ .../documents/task5_agent_guidance.md                            |    0
+ pyproject.toml => JEPA-for-t-cells/pyproject.toml                |    0
+ requirements.txt => JEPA-for-t-cells/requirements.txt            |    0
+ JEPA-for-t-cells/scripts/btla_crispri_track.py                   |  165 [32m+[m
+ JEPA-for-t-cells/scripts/btla_csls_track.py                      |  201 [32m+[m
+ JEPA-for-t-cells/scripts/btla_multiomics_track.py                |  284 [32m+[m
+ JEPA-for-t-cells/scripts/btla_paperclip_panel.py                 |  142 [32m+[m
+ JEPA-for-t-cells/scripts/build_embeddings.py                     |  145 [32m+[m
+ JEPA-for-t-cells/scripts/build_esm2_gene_embeddings.py           |   66 [32m+[m
+ {scripts => JEPA-for-t-cells/scripts}/check_sigreg.py            |    0
+ JEPA-for-t-cells/scripts/embed_external_bulk.py                  |  231 [32m+[m
+ .../scripts}/exp4_armA_collapse_diagnostic.py                    |    0
+ .../scripts}/exp4_armA_gene_meanpool_eval.py                     |    0
+ .../scripts}/exp4_armA_pc_axis_diagnostic.py                     |    0
+ .../scripts}/exp4_representation_checks.py                       |    0
+ JEPA-for-t-cells/scripts/export_btla_jepa_embeddings.py          |  155 [32m+[m
+ JEPA-for-t-cells/scripts/grade_btla_paperclip.py                 |  100 [32m+[m
+ {scripts => JEPA-for-t-cells/scripts}/prep_data.py               |    0
+ JEPA-for-t-cells/scripts/run_btla_paperclip.py                   |  193 [32m+[m
+ JEPA-for-t-cells/scripts/save_gene_embeddings.py                 |  147 [32m+[m
+ JEPA-for-t-cells/scripts/score_benchmark.py                      |  189 [32m+[m
+ {scripts => JEPA-for-t-cells/scripts}/task5_exp4_armA.py         |  131 [32m+[m[31m-[m
+ {scripts => JEPA-for-t-cells/scripts}/train_exp3.py              |    0
+ {scripts => JEPA-for-t-cells/scripts}/train_jepa.py              |    0
+ JEPA-for-t-cells/src/jepa_poc/.DS_Store                          |  Bin [31m0[m -> [32m6148[m bytes
+ {src => JEPA-for-t-cells/src}/jepa_poc/__init__.py               |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/baselines/__init__.py     |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/baselines/pca.py          |    0
+ .../src}/jepa_poc/baselines/scvi_baseline.py                     |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/baselines/trivial.py      |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/config.py                 |    0
+ JEPA-for-t-cells/src/jepa_poc/data/__init__.py                   |    1 [32m+[m
+ JEPA-for-t-cells/src/jepa_poc/data/esm_embeddings.py             |   88 [32m+[m
+ JEPA-for-t-cells/src/jepa_poc/data/hvg.py                        |   29 [32m+[m
+ JEPA-for-t-cells/src/jepa_poc/data/loader.py                     |  245 [32m+[m
+ JEPA-for-t-cells/src/jepa_poc/data/masking.py                    |   66 [32m+[m
+ JEPA-for-t-cells/src/jepa_poc/data/synthetic.py                  |   72 [32m+[m
+ JEPA-for-t-cells/src/jepa_poc/data/vocab.py                      |   53 [32m+[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/__init__.py          |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/annotation.py        |   39 [32m+[m[31m-[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/decoders.py          |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/embedders.py         |   20 [32m+[m[31m-[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/gene_features.py     |    0
+ JEPA-for-t-cells/src/jepa_poc/eval/hallmark.py                   |   49 [32m+[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/metrics.py           |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/perturbation.py      |   21 [32m+[m[31m-[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/pools.py             |   33 [32m+[m[31m-[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/retrieval.py         |   65 [32m+[m[31m-[m
+ JEPA-for-t-cells/src/jepa_poc/eval/string_ppi.py                 |  132 [32m+[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/eval/tasks.py             |    7 [32m+[m[31m-[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/models/__init__.py        |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/models/encoder.py         |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/models/gene_tokenizer.py  |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/models/jepa.py            |    0
+ JEPA-for-t-cells/src/jepa_poc/models/jepa_recon.py               |  302 [32m+[m
+ {src => JEPA-for-t-cells/src}/jepa_poc/models/jepa_sigreg.py     |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/models/predictor.py       |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/train/__init__.py         |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/train/callbacks.py        |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/train/lit_module.py       |    0
+ {src => JEPA-for-t-cells/src}/jepa_poc/train/lit_module_exp3.py  |    0
+ JEPA-implementation-report.md                                    |  133 [31m-[m
+ PROJECT_NARRATIVE.md                                             |  241 [31m-[m
+ README.md                                                        |  297 [32m+[m[31m-[m
+ configs/exp2.yaml                                                |  135 [31m-[m
+ configs/gene_vocab_4000.tsv                                      | 4001 [31m-----------[m
+ experiment_2_implementation_plan.md                              |  336 [31m-[m
+ experiment_2_preparation.md                                      |  305 [31m-[m
+ experiment_3_implementation_plan.md                              |  231 [31m-[m
+ figures/make_benchmark_figures.py                                |  344 [32m+[m
+ figures/make_btla_figures.py                                     |  320 [32m+[m
+ literature_validation/paperclip_tf_tcr_evidence.csv              | 1852 [31m-----[m
+ literature_validation/paperclip_tf_tcr_evidence_v2.csv           | 9658 [31m---------------------------[m
+ literature_validation/paperclip_tf_tcr_validation.csv            |   20 [31m-[m
+ literature_validation/paperclip_tf_tcr_validation.md             |   25 [31m-[m
+ literature_validation/paperclip_tf_tcr_validation_v2.csv         |   20 [31m-[m
+ literature_validation/paperclip_tf_tcr_validation_v2.md          |   51 [31m-[m
+ ood_compression_diagnostic.md                                    |   91 [31m-[m
+ requirements-analysis.txt                                        |   12 [32m+[m
+ scripts/build_grn.py                                             |  347 [31m-[m
+ scripts/eval_annotation.py                                       |  130 [31m-[m
+ scripts/eval_perturbation.py                                     |  417 [31m--[m
+ scripts/exp2_gene_umap.py                                        |  180 [31m-[m
+ scripts/exp2_mlp_probe.py                                        |  236 [31m-[m
+ scripts/exp2_tf_deg_csls.py                                      |  160 [31m-[m
+ scripts/exp2_tf_deg_enrichment.py                                |  162 [31m-[m
+ scripts/make_figures.py                                          |   87 [31m-[m
+ scripts/plot_training_curves_compare.py                          |  246 [31m-[m
+ scripts/run_annotation_eval.sh                                   |   28 [31m-[m
+ scripts/run_eval_chain.sh                                        |   45 [31m-[m
+ scripts/run_exp2_downstream.sh                                   |   88 [31m-[m
+ scripts/run_exp2_eval_earlystop.sh                               |  101 [31m-[m
+ scripts/run_perturb_eval.sh                                      |   28 [31m-[m
+ scripts/write_exp2_report.py                                     |   85 [31m-[m
+ task5b_followup_offset_centering.md                              |   93 [31m-[m
+ tests/conftest.py                                                |   17 [31m-[m
+ tests/test_ema.py                                                |   20 [31m-[m
+ tests/test_loss.py                                               |   18 [31m-[m
+ tests/test_masking.py                                            |   20 [31m-[m
+ tests/test_overfit.py                                            |   39 [31m-[m
+ within_batch_regularizer_handoff.md                              |  117 [31m-[m
+ 133 files changed, 15116 insertions(+), 20269 deletions(-)
